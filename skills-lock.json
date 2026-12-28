@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "big-pics-little-words": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "3c21c001844aadc2dfbb26c7023d9713309224e73cd4e24c18ab37fdfcd4c153",
+      "skillPath": "skills/big-pics-little-words/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "design-artifact": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "ce0bbc7249af7ff609e7515e7cdbc16f2415ebfbbc6f84de02e6a6f4631280f4",
+      "skillPath": "skills/design-artifact/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "diagram-design": {
+      "commit": "987b52658a9dd4f1677a9fdd44c26c41d259bda4",
+      "computedHash": "0229583f32b0f81f2119b7d7b632cbeb2b2f790e2832fa08c439bfe8f92b7062",
+      "skillPath": "skills/diagram-design/SKILL.md",
+      "source": "cathrynlavery/diagram-design",
+      "sourceType": "github"
+    },
+    "html": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "5e224c54bc9005eb4056c684a2c2e2b3aec94f7b79ee51b3c6491ffbc4c2e213",
+      "skillPath": "skills/html/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "html-diagram": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "13ddec88c011af0607d21d6e3bd2fbb9d508a63fbcdc4f24df70de5a8132eaa6",
+      "skillPath": "skills/html-diagram/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "html-plan": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "08c67601117f52371d990e8e857cfd99930755bb679c57e3c17ae0b159510552",
+      "skillPath": "skills/html-plan/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "html-prototype": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "7f82fd83b81f853e3b3f973073be4e82f93875b190f4a3f4a35b9801ace825cd",
+      "skillPath": "skills/html-prototype/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "html-wireframe": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "9a3e772a26403dfaa4b2cbc56bd9fe170ff63e49f3fe2219af378317124f8047",
+      "skillPath": "skills/html-wireframe/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    },
+    "one-pager": {
+      "commit": "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+      "computedHash": "19a9cbeaa030374c6d4198b05dce579960b633e212474e242d8dd0483f6260b4",
+      "skillPath": "skills/one-pager/SKILL.md",
+      "source": "plannotator/effective-html",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

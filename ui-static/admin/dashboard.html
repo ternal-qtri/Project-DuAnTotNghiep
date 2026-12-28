@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vieclamhub">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — ViecLamHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../assets/theme.css" />
+</head>
+<body class="min-h-screen bg-[#F9F8F6]">
+  <div class="drawer lg:drawer-open">
+    <input id="admin-drawer" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <header class="navbar bg-white border-b border-stone-200 px-4 sm:px-6 h-16 sticky top-0 z-30">
+        <div class="flex-1 gap-3">
+          <label for="admin-drawer" class="btn btn-ghost btn-sm lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+          <h1 class="font-bold text-base sm:text-lg text-zinc-900">Admin Dashboard — Tổng quan Hệ thống</h1>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-zinc-900 text-white text-xs font-semibold">Quản trị viên</span>
+      </header>
+
+      <main class="p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto space-y-6">
+
+        <!-- 4 KPI Cards -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Tổng người dùng</span>
+              <span class="w-8 h-8 rounded-lg bg-stone-100 text-zinc-700 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-zinc-900 font-heading">4,820</div>
+            <div class="text-xs font-medium text-emerald-700">+12% so với tháng trước</div>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Công ty chờ duyệt</span>
+              <span class="w-8 h-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-orange-600 font-heading">5</div>
+            <a href="./approve-companies.html" class="text-xs font-semibold text-orange-600 hover:underline inline-block">Xử lý ngay →</a>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Tin tuyển dụng chờ duyệt</span>
+              <span class="w-8 h-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-orange-600 font-heading">12</div>
+            <a href="./approve-jobs.html" class="text-xs font-semibold text-orange-600 hover:underline inline-block">Kiểm duyệt ngay →</a>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Lượt AI phân tích CV</span>
+              <span class="w-8 h-8 rounded-lg bg-stone-100 text-zinc-700 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-zinc-900 font-heading">1,940</div>
+            <div class="text-xs text-zinc-500">Tỷ lệ thành công 99.2%</div>
+          </div>
+        </section>
+
+        <!-- 2-Column Analytics -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Left: Growth Chart (7 cols) -->
+          <section class="lg:col-span-7 bg-white border border-stone-200 rounded-2xl p-6 space-y-5">
+            <div class="flex items-center justify-between">
+              <div>
+                <h2 class="font-bold text-base text-zinc-900">Tăng trưởng tin tuyển dụng 6 tháng</h2>
+                <p class="text-xs text-zinc-500">Số lượng tin được duyệt theo tháng</p>
+              </div>
+              <span class="text-xs font-semibold text-emerald-700">+28% YoY</span>
+            </div>
+            <div class="grid grid-cols-6 gap-4 items-end h-44 pt-4 border-b border-stone-100 pb-2 text-center">
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[34px] bg-stone-200 rounded-t-md" style="height: 45%"></div>
+                <span class="text-[11px] text-zinc-500">T7</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[34px] bg-stone-200 rounded-t-md" style="height: 58%"></div>
+                <span class="text-[11px] text-zinc-500">T8</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[34px] bg-stone-300 rounded-t-md" style="height: 64%"></div>
+                <span class="text-[11px] text-zinc-500">T9</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[34px] bg-stone-400 rounded-t-md" style="height: 75%"></div>
+                <span class="text-[11px] text-zinc-500">T10</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[34px] bg-orange-500 rounded-t-md" style="height: 86%"></div>
+                <span class="text-[11px] text-zinc-500">T11</span>
+              </div>
+              <div class="flex flex-col items-center gap-2 h-full justify-end">
+                <div class="w-full max-w-[34px] bg-orange-600 rounded-t-md" style="height: 100%"></div>
+                <span class="text-[11px] font-bold text-zinc-900">T12</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Right: Industry Breakdown (5 cols) -->
+          <section class="lg:col-span-5 bg-white border border-stone-200 rounded-2xl p-6 space-y-5">
+            <div>
+              <h2 class="font-bold text-base text-zinc-900">Tỷ trọng việc làm theo ngành</h2>
+              <p class="text-xs text-zinc-500">Phân bổ trên toàn hệ thống</p>
+            </div>
+            <div class="space-y-4 text-xs">
+              <div class="space-y-1.5">
+                <div class="flex justify-between font-medium"><span class="text-zinc-700">Công nghệ thông tin</span><span class="font-bold text-zinc-900">42%</span></div>
+                <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden"><div class="bg-orange-600 h-full rounded-full" style="width: 42%"></div></div>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between font-medium"><span class="text-zinc-700">Kinh doanh / Sales</span><span class="font-bold text-zinc-900">24%</span></div>
+                <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden"><div class="bg-zinc-900 h-full rounded-full" style="width: 24%"></div></div>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between font-medium"><span class="text-zinc-700">Marketing / Truyền thông</span><span class="font-bold text-zinc-900">18%</span></div>
+                <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden"><div class="bg-amber-500 h-full rounded-full" style="width: 18%"></div></div>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between font-medium"><span class="text-zinc-700">Tài chính / Kế toán</span><span class="font-bold text-zinc-900">16%</span></div>
+                <div class="w-full bg-stone-100 h-2 rounded-full overflow-hidden"><div class="bg-emerald-600 h-full rounded-full" style="width: 16%"></div></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- Dark Charcoal Sidebar -->
+    <div class="drawer-side z-40">
+      <label for="admin-drawer" class="drawer-overlay"></label>
+      <aside class="w-64 min-h-full bg-zinc-900 text-zinc-300 p-4 flex flex-col border-r border-zinc-800">
+        <a href="../index.html" class="flex items-center gap-2.5 text-lg font-extrabold font-heading text-white px-2 mb-7">
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          </span>
+          <span>ViecLam<span class="text-orange-500">Hub</span></span>
+        </a>
+        <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500 px-3 mb-2">Quản trị Hệ thống</div>
+        <ul class="menu gap-1 text-sm font-medium flex-1 px-0">
+          <li><a href="./dashboard.html" class="bg-orange-600 text-white font-semibold rounded-lg">Dashboard</a></li>
+          <li><a href="./approve-jobs.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Duyệt tin tuyển dụng</a></li>
+          <li><a href="./approve-companies.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Duyệt công ty</a></li>
+          <li><a href="./users.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Quản lý người dùng</a></li>
+          <li><a href="./categories.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Quản lý danh mục</a></li>
+        </ul>
+        <div class="pt-4 border-t border-zinc-800">
+          <a href="../index.html" class="btn btn-ghost btn-xs w-full justify-start text-zinc-400 hover:text-white">← Về trang chủ</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

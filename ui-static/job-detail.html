@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vieclamhub">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Senior Java Spring Boot Developer — ViecLamHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/theme.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="navbar max-w-7xl mx-auto px-4 sm:px-6 h-16">
+      <div class="navbar-start">
+        <a href="./index.html" class="flex items-center gap-2.5 text-lg font-extrabold font-heading text-zinc-900">
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          </span>
+          <span>ViecLam<span class="text-orange-600">Hub</span></span>
+        </a>
+      </div>
+
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium text-sm text-zinc-600 gap-1">
+          <li><a href="./jobs.html" class="text-zinc-900 font-semibold bg-stone-100 rounded-lg">Việc làm</a></li>
+          <li><a href="./candidate/ai-recommendations.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">AI Gợi ý theo CV</a></li>
+          <li><a href="./company-detail.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">Công ty</a></li>
+          <li><a href="./candidate/dashboard.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">Ứng viên</a></li>
+          <li><a href="./employer/dashboard.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">Nhà tuyển dụng</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-end gap-2">
+        <a href="./login.html" class="btn btn-ghost btn-sm text-zinc-700 font-medium">Đăng nhập</a>
+        <a href="./register.html" class="btn btn-sm bg-zinc-900 hover:bg-zinc-800 text-white border-0 font-medium px-4">Đăng ký</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dark Architectural Top Band (Overlapping Anchor) -->
+  <div class="bg-zinc-900 text-zinc-300 border-b border-zinc-800 pt-5 pb-28" style="background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 40px 40px;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between text-xs">
+      <div class="flex items-center gap-2 overflow-x-auto whitespace-nowrap">
+        <a href="./index.html" class="hover:text-white transition">Trang chủ</a>
+        <span class="text-zinc-600">/</span>
+        <a href="./jobs.html" class="hover:text-white transition">Việc làm</a>
+        <span class="text-zinc-600">/</span>
+        <span class="text-white font-medium truncate">Senior Java Spring Boot Developer</span>
+      </div>
+      <a href="./jobs.html" class="hidden sm:inline-flex items-center gap-1 font-medium text-zinc-300 hover:text-orange-400 transition shrink-0">
+        ← Quay lại danh sách
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Content (Overlaps the dark band) -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 -mt-20 pb-12 w-full flex-1 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+
+      <!-- Left Column: Job Header & JD -->
+      <div class="lg:col-span-8 space-y-6">
+
+        <!-- Job Header Card -->
+        <section class="bg-white border border-stone-200 rounded-2xl layered-shadow p-6 sm:p-8 space-y-6">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-xl bg-stone-100 border border-stone-200 text-zinc-900 font-extrabold flex items-center justify-center text-lg shrink-0">FT</div>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-tight">Senior Java Spring Boot Developer</h1>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 text-sm">
+                <a href="./company-detail.html" class="font-semibold text-orange-600 hover:underline">FPT Software</a>
+                <span class="text-stone-300">•</span>
+                <span class="inline-flex items-center gap-1 text-xs text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full font-medium">
+                  Doanh nghiệp xác thực
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Column Key Info -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-5 border-y border-stone-100">
+            <div class="space-y-1">
+              <div class="text-xs text-zinc-500">Mức lương</div>
+              <div class="text-sm sm:text-base font-extrabold text-orange-600">25 - 40 triệu</div>
+            </div>
+            <div class="space-y-1">
+              <div class="text-xs text-zinc-500">Địa điểm</div>
+              <div class="text-sm font-semibold text-zinc-900">Hà Nội (Cầu Giấy)</div>
+            </div>
+            <div class="space-y-1">
+              <div class="text-xs text-zinc-500">Kinh nghiệm</div>
+              <div class="text-sm font-semibold text-zinc-900">2 - 4 năm</div>
+            </div>
+            <div class="space-y-1">
+              <div class="text-xs text-zinc-500">Hạn nộp hồ sơ</div>
+              <div class="text-sm font-semibold text-zinc-900">15/01/2027</div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-semibold text-zinc-500 mr-1">Kỹ năng:</span>
+            <span class="px-2.5 py-1 rounded-md bg-stone-100 text-zinc-800 text-xs font-medium">Java 17</span>
+            <span class="px-2.5 py-1 rounded-md bg-stone-100 text-zinc-800 text-xs font-medium">Spring Boot 3</span>
+            <span class="px-2.5 py-1 rounded-md bg-stone-100 text-zinc-800 text-xs font-medium">SQL Server</span>
+            <span class="px-2.5 py-1 rounded-md bg-stone-100 text-zinc-800 text-xs font-medium">RESTful API</span>
+            <span class="px-2.5 py-1 rounded-md bg-stone-100 text-zinc-800 text-xs font-medium">Docker</span>
+          </div>
+
+          <!-- Actions -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button onclick="apply_modal.showModal()" class="btn bg-orange-600 hover:bg-orange-700 text-white border-0 px-8 font-semibold flex-1 sm:flex-none">
+              Ứng tuyển ngay
+            </button>
+            <button onclick="toggleSaveJob(this)" class="btn btn-outline border-stone-300 text-zinc-700 hover:bg-stone-100 hover:border-stone-400">
+              Lưu tin
+            </button>
+            <button onclick="showToast('Đã sao chép liên kết việc làm!', 'info')" class="btn btn-ghost btn-sm text-zinc-500 ml-auto">
+              Chia sẻ
+            </button>
+          </div>
+        </section>
+
+        <!-- Job Description Details -->
+        <section class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 space-y-8">
+          <div>
+            <h2 class="text-lg font-bold text-zinc-900 mb-3">Mô tả công việc</h2>
+            <ul class="list-disc pl-5 space-y-2 text-sm text-zinc-700 leading-relaxed">
+              <li>Thiết kế, phát triển và tối ưu các dịch vụ backend sử dụng Java 17+, Spring Boot 3 và kiến trúc Modular Monolith / Microservices.</li>
+              <li>Xây dựng cấu trúc cơ sở dữ liệu trên Microsoft SQL Server, tối ưu câu truy vấn phức tạp và đánh index hiệu năng cao.</li>
+              <li>Phối hợp chặt chẽ với đội Frontend (Nuxt / Vue.js) để thiết kế RESTful API chuẩn hóa, bảo mật bằng JWT & Spring Security.</li>
+              <li>Tham gia review code, viết unit test (JUnit 5, Mockito) và đóng gói triển khai qua Docker.</li>
+            </ul>
+          </div>
+
+          <div class="border-t border-stone-100 pt-6">
+            <h2 class="text-lg font-bold text-zinc-900 mb-3">Yêu cầu ứng viên</h2>
+            <ul class="list-disc pl-5 space-y-2 text-sm text-zinc-700 leading-relaxed">
+              <li>Có từ 2 năm kinh nghiệm lập trình Java Backend với Spring Boot, Spring Data JPA.</li>
+              <li>Thành thạo SQL Server (hoặc các hệ quản trị CSDL quan hệ tương đương).</li>
+              <li>Hiểu rõ nguyên lý OOP, SOLID, thiết kế REST API và quản lý phiên bản bằng Git.</li>
+              <li>Có kinh nghiệm làm việc với Docker, Redis hoặc hệ thống tuyển dụng/thương mại điện tử là một lợi thế.</li>
+            </ul>
+          </div>
+
+          <div class="border-t border-stone-100 pt-6">
+            <h2 class="text-lg font-bold text-zinc-900 mb-3">Quyền lợi & Phúc lợi</h2>
+            <ul class="list-disc pl-5 space-y-2 text-sm text-zinc-700 leading-relaxed">
+              <li>Thu nhập cạnh tranh 25 – 40 triệu VNĐ/tháng, thưởng tháng 13 và thưởng hiệu suất dự án.</li>
+              <li>Gói bảo hiểm sức khỏe FPT Care cho bản thân và người thân, khám sức khỏe định kỳ hàng năm.</li>
+              <li>Làm việc linh hoạt Hybrid (tối đa 2 ngày/tuần tại nhà), hỗ trợ chi phí thi chứng chỉ chuyên môn.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Similar Jobs -->
+        <section class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-bold text-zinc-900">Việc làm tương tự</h2>
+            <a href="./jobs.html" class="text-xs font-semibold text-orange-600 hover:underline">Xem tất cả →</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <a href="./job-detail.html" class="job-card rounded-2xl p-5 block">
+              <div class="flex items-start justify-between gap-2">
+                <div class="font-bold text-zinc-900 hover:text-orange-600">Java Backend Engineer (Fintech)</div>
+                <span class="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-700 text-[11px] font-bold shrink-0">AI 86%</span>
+              </div>
+              <p class="text-xs text-zinc-500 mt-1">VNPAY • TP. Hồ Chí Minh</p>
+              <div class="text-sm font-extrabold text-zinc-900 mt-4">22 - 35 triệu</div>
+            </a>
+            <a href="./job-detail.html" class="job-card rounded-2xl p-5 block">
+              <div class="flex items-start justify-between gap-2">
+                <div class="font-bold text-zinc-900 hover:text-orange-600">Frontend Nuxt / Vue.js Engineer</div>
+                <span class="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-700 text-[11px] font-bold shrink-0">AI 88%</span>
+              </div>
+              <p class="text-xs text-zinc-500 mt-1">MB Bank Digital • Hà Nội</p>
+              <div class="text-sm font-extrabold text-zinc-900 mt-4">20 - 35 triệu</div>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: AI Matching & Company Card -->
+      <aside class="lg:col-span-4 space-y-6">
+
+        <!-- AI CV Matching Card (Stripe-style Crisp Card) -->
+        <div class="bg-white border border-stone-200 rounded-2xl layered-shadow p-6 space-y-5 lg:sticky lg:top-24">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-orange-600">AI CV Matching</span>
+            <span class="px-2 py-0.5 rounded-md bg-stone-100 text-zinc-600 text-[11px] font-medium">Beta</span>
+          </div>
+
+          <!-- CV Selector -->
+          <div>
+            <label class="text-xs text-zinc-500 block mb-1.5">So sánh với CV của bạn:</label>
+            <select id="cv-compare-select" onchange="updateAiMatchPreview()" class="select select-bordered select-sm w-full bg-[#F9F8F6] border-stone-200 text-zinc-800 text-xs">
+              <option value="java" selected>CV_Java_Backend_2027.pdf (Mặc định)</option>
+              <option value="fullstack">CV_Fullstack_Nuxt_Spring.pdf</option>
+            </select>
+          </div>
+
+          <!-- Score Block -->
+          <div class="bg-[#F9F8F6] border border-stone-200 rounded-xl p-4 space-y-3">
+            <div class="flex items-baseline justify-between">
+              <span class="text-sm font-bold text-zinc-900" id="ai-verdict">Rất phù hợp</span>
+              <span class="text-3xl font-extrabold text-orange-600 font-heading" id="ai-score-text">92%</span>
+            </div>
+            <div class="w-full bg-stone-200 h-2 rounded-full overflow-hidden">
+              <div id="ai-score-bar" class="bg-orange-600 h-full rounded-full transition-all duration-300" style="width: 92%"></div>
+            </div>
+            <p id="ai-summary" class="text-xs text-zinc-600 leading-relaxed">
+              CV của bạn đáp ứng 4/5 kỹ năng cốt lõi và khớp khoảng kinh nghiệm 2 - 4 năm của vị trí này.
+            </p>
+          </div>
+
+          <!-- Matched Skills -->
+          <div class="space-y-2">
+            <div class="text-xs font-semibold text-zinc-700">Kỹ năng đã khớp:</div>
+            <div id="matched-skills" class="flex flex-wrap gap-1.5">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-stone-100 border border-stone-200 text-[11px] font-medium text-zinc-800">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Java 17
+              </span>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-stone-100 border border-stone-200 text-[11px] font-medium text-zinc-800">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Spring Boot
+              </span>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-stone-100 border border-stone-200 text-[11px] font-medium text-zinc-800">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> SQL Server
+              </span>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-stone-100 border border-stone-200 text-[11px] font-medium text-zinc-800">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> REST API
+              </span>
+            </div>
+          </div>
+
+          <!-- Missing Skills -->
+          <div class="space-y-2">
+            <div class="text-xs font-semibold text-zinc-700">Cần bổ sung trong CV:</div>
+            <div id="missing-skills" class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-[11px] font-medium text-amber-800">Docker</span>
+              <span class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-[11px] font-medium text-amber-800">JUnit 5</span>
+            </div>
+          </div>
+
+          <a href="./candidate/ai-recommendations.html" class="btn btn-sm btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900 w-full">
+            Xem tất cả việc làm AI gợi ý →
+          </a>
+        </div>
+
+        <!-- Company Card -->
+        <div class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-stone-100 border border-stone-200 text-zinc-900 font-extrabold flex items-center justify-center text-sm shrink-0">FT</div>
+            <div>
+              <h3 class="font-bold text-zinc-900">FPT Software</h3>
+              <p class="text-xs text-zinc-500">Công nghệ thông tin</p>
+            </div>
+          </div>
+          <div class="space-y-2 text-xs text-zinc-600 pt-2 border-t border-stone-100">
+            <div class="flex justify-between">
+              <span class="text-zinc-400">Quy mô</span>
+              <span class="font-medium text-zinc-800">10,000+ nhân viên</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-zinc-400">Địa điểm</span>
+              <span class="font-medium text-zinc-800">Cầu Giấy, Hà Nội</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-zinc-400">Đang tuyển</span>
+              <span class="font-medium text-orange-600">42 vị trí</span>
+            </div>
+          </div>
+          <a href="./company-detail.html" class="btn btn-sm btn-ghost border border-stone-200 text-zinc-800 w-full">
+            Xem trang công ty →
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Apply Modal -->
+  <dialog id="apply_modal" class="modal">
+    <div class="modal-box bg-white border border-stone-200 rounded-2xl max-w-lg">
+      <h3 class="font-extrabold text-lg text-zinc-900">Ứng tuyển: Senior Java Spring Boot Developer</h3>
+      <p class="text-xs text-zinc-500 mt-1">Hồ sơ của bạn sẽ được gửi trực tiếp tới FPT Software</p>
+
+      <div class="space-y-4 mt-5">
+        <div>
+          <label class="text-xs font-semibold text-zinc-700 block mb-2">Chọn CV ứng tuyển</label>
+          <div class="space-y-2">
+            <label class="flex items-center justify-between p-3 rounded-xl border-2 border-orange-600 bg-orange-50/30 cursor-pointer">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="apply_cv" class="radio radio-primary radio-sm" checked />
+                <div>
+                  <div class="text-sm font-bold text-zinc-900">CV_Java_Backend_2027.pdf</div>
+                  <div class="text-xs text-zinc-500">CV mặc định • Tải lên 20/12/2026</div>
+                </div>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-orange-100 text-orange-700 text-xs font-bold">92%</span>
+            </label>
+            <label class="flex items-center justify-between p-3 rounded-xl border border-stone-200 hover:border-stone-300 cursor-pointer">
+              <div class="flex items-center gap-3">
+                <input type="radio" name="apply_cv" class="radio radio-primary radio-sm" />
+                <div>
+                  <div class="text-sm font-bold text-zinc-900">CV_Fullstack_Nuxt_Spring.pdf</div>
+                  <div class="text-xs text-zinc-500">Tải lên 12/12/2026</div>
+                </div>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-stone-100 text-zinc-700 text-xs font-bold">84%</span>
+            </label>
+          </div>
+        </div>
+
+        <div>
+          <label class="text-xs font-semibold text-zinc-700 block mb-1.5">Thư giới thiệu (không bắt buộc)</label>
+          <textarea class="textarea textarea-bordered w-full bg-[#F9F8F6] border-stone-200 text-sm" rows="3" placeholder="Chia sẻ ngắn gọn kinh nghiệm nổi bật hoặc lý do bạn phù hợp với vị trí này..."></textarea>
+        </div>
+      </div>
+
+      <div class="modal-action">
+        <form method="dialog" class="flex gap-2">
+          <button class="btn btn-ghost btn-sm text-zinc-600">Hủy</button>
+          <button type="button" onclick="apply_modal.close(); showToast('Đã nộp hồ sơ ứng tuyển thành công!');" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0 px-6 font-semibold">
+            Xác nhận nộp hồ sơ
+          </button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./assets/app.js"></script>
+  <script>
+    function updateAiMatchPreview() {
+      const val = document.getElementById('cv-compare-select').value;
+      const scoreText = document.getElementById('ai-score-text');
+      const scoreBar = document.getElementById('ai-score-bar');
+      const verdict = document.getElementById('ai-verdict');
+      const summary = document.getElementById('ai-summary');
+
+      if (val === 'java') {
+        scoreText.textContent = '92%';
+        scoreBar.style.width = '92%';
+        verdict.textContent = 'Rất phù hợp';
+        summary.textContent = 'CV của bạn đáp ứng 4/5 kỹ năng cốt lõi và khớp khoảng kinh nghiệm 2 - 4 năm của vị trí này.';
+      } else {
+        scoreText.textContent = '84%';
+        scoreBar.style.width = '84%';
+        verdict.textContent = 'Khá phù hợp';
+        summary.textContent = 'CV thiên về Fullstack (Nuxt + Spring), đáp ứng tốt phần API nhưng cần nhấn mạnh thêm kinh nghiệm SQL Server.';
+      }
+      showToast('Đã cập nhật phân tích AI theo CV đã chọn!', 'info');
+    }
+  </script>
+</body>
+</html>

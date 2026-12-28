@@ -1,0 +1,93 @@
+/* ViecLamHub — Warm Stone & Bold Orange Theme (Stripe-inspired) for daisyUI 4 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root,
+[data-theme="vieclamhub"] {
+  color-scheme: light;
+  /* Primary: Bold Orange (#EA580C) */
+  --p: 60% 0.20 36;
+  --pc: 100% 0 0;
+  /* Secondary: Deep Charcoal Ink (#18181B) */
+  --s: 21% 0.01 260;
+  --sc: 100% 0 0;
+  /* Accent: Warm Amber (#D97706) */
+  --a: 68% 0.16 65;
+  --ac: 100% 0 0;
+  /* Neutral */
+  --n: 21% 0.01 260;
+  --nc: 98% 0 0;
+  /* Base surfaces: Pure White & Warm Stone */
+  --b1: 100% 0 0;
+  --b2: 97.5% 0.004 75;
+  --b3: 93% 0.006 75;
+  --bc: 20% 0.01 260;
+
+  /* Semantic */
+  --in: 58% 0.16 250;
+  --inc: 100% 0 0;
+  --su: 58% 0.16 152;
+  --suc: 100% 0 0;
+  --wa: 74% 0.16 70;
+  --wac: 20% 0.02 50;
+  --er: 58% 0.20 25;
+  --erc: 100% 0 0;
+
+  --rounded-box: 0.875rem;
+  --rounded-btn: 0.5rem;
+  --rounded-badge: 9999px;
+  --tab-radius: 0.5rem;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #F9F8F6;
+  color: #18181B;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Subtle architectural grid background (Stripe-style, no loud gradients) */
+.hero-stone-grid {
+  background-color: #F9F8F6;
+  background-image:
+    linear-gradient(to right, rgba(24, 24, 27, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 24, 27, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.stripe-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E5E4;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.2s ease;
+}
+
+.stripe-card:hover {
+  transform: translateY(-2px);
+  border-color: #D6D3D1;
+  box-shadow: 0 16px 32px -12px rgba(24, 24, 27, 0.08);
+}
+
+.job-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E5E4;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+  border-color: #EA580C;
+  box-shadow: 0 12px 28px -10px rgba(234, 88, 12, 0.12);
+}
+
+.layered-shadow {
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.04),
+    0 12px 32px -8px rgba(24, 24, 27, 0.08),
+    0 24px 48px -16px rgba(24, 24, 27, 0.06);
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vieclamhub">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng tin tuyển dụng — ViecLamHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../assets/theme.css" />
+</head>
+<body class="min-h-screen bg-[#F9F8F6]">
+  <div class="drawer lg:drawer-open">
+    <input id="emp-drawer" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <header class="navbar bg-white border-b border-stone-200 px-4 sm:px-6 h-16 sticky top-0 z-30">
+        <div class="flex-1 gap-3">
+          <label for="emp-drawer" class="btn btn-ghost btn-sm lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+          <h1 class="font-bold text-base sm:text-lg text-zinc-900">Đăng / Chỉnh sửa tin tuyển dụng</h1>
+        </div>
+        <a href="./jobs.html" class="btn btn-ghost btn-sm text-zinc-600">← Danh sách tin</a>
+      </header>
+
+      <main class="p-4 sm:p-6 lg:p-8 max-w-4xl w-full mx-auto">
+        <form onsubmit="event.preventDefault(); showToast('Đã gửi tin tuyển dụng chờ Admin duyệt!');" class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 space-y-6">
+          <div class="pb-4 border-b border-stone-100">
+            <h2 class="font-bold text-lg text-zinc-900">Thông tin vị trí tuyển dụng</h2>
+            <p class="text-xs text-zinc-500 mt-0.5">Tin sau khi đăng sẽ được kiểm duyệt trước khi hiển thị công khai và gợi ý bằng AI</p>
+          </div>
+
+          <div class="form-control">
+            <label class="text-xs font-semibold text-zinc-700 mb-1.5">Tiêu đề vị trí tuyển dụng *</label>
+            <input type="text" placeholder="VD: Senior Java Spring Boot Developer" class="input input-bordered bg-[#F9F8F6] border-stone-200 focus:bg-white focus:border-orange-600 text-sm" required />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Ngành nghề</label>
+              <select class="select select-bordered bg-[#F9F8F6] border-stone-200 text-sm">
+                <option selected>Công nghệ thông tin</option>
+                <option>Marketing / Truyền thông</option>
+                <option>Kinh doanh / Sales</option>
+                <option>Tài chính / Kế toán</option>
+              </select>
+            </div>
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Tỉnh / Thành phố</label>
+              <select class="select select-bordered bg-[#F9F8F6] border-stone-200 text-sm">
+                <option selected>Hà Nội</option>
+                <option>TP. Hồ Chí Minh</option>
+                <option>Đà Nẵng</option>
+                <option>Remote</option>
+              </select>
+            </div>
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Kinh nghiệm yêu cầu</label>
+              <select class="select select-bordered bg-[#F9F8F6] border-stone-200 text-sm">
+                <option>Fresher / Mới tốt nghiệp</option>
+                <option>1 - 2 năm</option>
+                <option selected>2 - 4 năm</option>
+                <option>Trên 5 năm</option>
+              </select>
+            </div>
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Hình thức làm việc</label>
+              <select class="select select-bordered bg-[#F9F8F6] border-stone-200 text-sm">
+                <option selected>Full-time</option>
+                <option>Hybrid</option>
+                <option>Remote</option>
+                <option>Part-time</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Lương tối thiểu (triệu)</label>
+              <input id="sal-min" type="number" value="25" class="input input-bordered bg-[#F9F8F6] border-stone-200 text-sm" />
+            </div>
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Lương tối đa (triệu)</label>
+              <input id="sal-max" type="number" value="40" class="input input-bordered bg-[#F9F8F6] border-stone-200 text-sm" />
+            </div>
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Quận / Khu vực cụ thể</label>
+              <input type="text" value="Cầu Giấy" placeholder="VD: Cầu Giấy" class="input input-bordered bg-[#F9F8F6] border-stone-200 text-sm" />
+            </div>
+            <div class="form-control">
+              <label class="text-xs font-semibold text-zinc-700 mb-1.5">Hạn nộp hồ sơ</label>
+              <input type="date" value="2027-01-15" class="input input-bordered bg-[#F9F8F6] border-stone-200 text-sm" />
+            </div>
+          </div>
+
+          <label class="inline-flex items-center gap-2 text-xs text-zinc-600 cursor-pointer">
+            <input type="checkbox" onchange="toggleNegotiableSalary(this)" class="checkbox checkbox-primary checkbox-xs" />
+            Mức lương thỏa thuận (ẩn khoảng lương cụ thể)
+          </label>
+
+          <div class="form-control">
+            <label class="text-xs font-semibold text-zinc-700 mb-1.5">Kỹ năng yêu cầu (phân tách bằng dấu phẩy — dùng cho AI Matching)</label>
+            <input type="text" placeholder="Java 17, Spring Boot, SQL Server, RESTful API, Docker" class="input input-bordered bg-[#F9F8F6] border-stone-200 text-sm" />
+          </div>
+
+          <!-- Repeatable List: Mô tả công việc -->
+          <div class="space-y-3 pt-2 border-t border-stone-100">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold uppercase tracking-wider text-zinc-700">Mô tả công việc</label>
+              <span class="text-[11px] text-zinc-400">Thêm từng đầu việc cụ thể</span>
+            </div>
+            <div id="desc-list" class="space-y-2.5"></div>
+            <button type="button" onclick="addRepeatableItem('desc-list', 'VD: Phát triển RESTful API bằng Spring Boot 3...')" class="btn btn-xs btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900">
+              + Thêm ý mô tả
+            </button>
+          </div>
+
+          <!-- Repeatable List: Yêu cầu ứng viên -->
+          <div class="space-y-3 pt-2 border-t border-stone-100">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold uppercase tracking-wider text-zinc-700">Yêu cầu ứng viên</label>
+              <span class="text-[11px] text-zinc-400">Thêm từng tiêu chí tuyển dụng</span>
+            </div>
+            <div id="req-list" class="space-y-2.5"></div>
+            <button type="button" onclick="addRepeatableItem('req-list', 'VD: Có từ 2 năm kinh nghiệm Java Backend...')" class="btn btn-xs btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900">
+              + Thêm yêu cầu
+            </button>
+          </div>
+
+          <!-- Repeatable List: Quyền lợi & Phúc lợi -->
+          <div class="space-y-3 pt-2 border-t border-stone-100">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold uppercase tracking-wider text-zinc-700">Quyền lợi & Phúc lợi</label>
+              <span class="text-[11px] text-zinc-400">Hiển thị ở mục Quyền lợi trên trang chi tiết</span>
+            </div>
+            <div id="benefit-list" class="space-y-2.5"></div>
+            <button type="button" onclick="addRepeatableItem('benefit-list', 'VD: Lương tháng 13, bảo hiểm sức khỏe...')" class="btn btn-xs btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900">
+              + Thêm quyền lợi
+            </button>
+          </div>
+
+          <div class="flex justify-end gap-3 pt-2 border-t border-stone-100">
+            <a href="./jobs.html" class="btn btn-ghost text-zinc-600">Hủy</a>
+            <button type="submit" class="btn bg-orange-600 hover:bg-orange-700 text-white border-0 px-8 font-semibold">Đăng tin tuyển dụng</button>
+          </div>
+        </form>
+      </main>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="emp-drawer" class="drawer-overlay"></label>
+      <aside class="w-64 min-h-full bg-zinc-900 text-zinc-300 p-4 flex flex-col border-r border-zinc-800">
+        <a href="../index.html" class="flex items-center gap-2.5 text-lg font-extrabold font-heading text-white px-2 mb-7">
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          </span>
+          <span>ViecLam<span class="text-orange-500">Hub</span></span>
+        </a>
+        <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500 px-3 mb-2">Cổng Nhà tuyển dụng</div>
+        <ul class="menu gap-1 text-sm font-medium flex-1 px-0">
+          <li><a href="./dashboard.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Dashboard</a></li>
+          <li><a href="./jobs.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Quản lý tin tuyển dụng</a></li>
+          <li><a href="./job-form.html" class="bg-orange-600 text-white font-semibold rounded-lg">Đăng tin mới</a></li>
+          <li><a href="./applicants.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Ứng viên & AI Match</a></li>
+          <li><a href="./company-profile.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Hồ sơ công ty</a></li>
+        </ul>
+        <div class="pt-4 border-t border-zinc-800 space-y-3">
+          <div class="flex items-center gap-3 px-2">
+            <img src="../assets/fpt-logo.svg" alt="FPT Software" class="w-9 h-9 rounded-lg border border-zinc-700 bg-white p-0.5 shrink-0" />
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-white truncate">FPT Software</div>
+              <div class="text-[11px] text-emerald-400 truncate">Đã xác thực</div>
+            </div>
+          </div>
+          <a href="../index.html" class="btn btn-ghost btn-xs w-full justify-start text-zinc-400 hover:text-white">← Về trang chủ</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <script src="../assets/app.js"></script>
+  <script>
+    function createItemRow(value = '', placeholder = '') {
+      const row = document.createElement('div');
+      row.className = 'bg-[#F9F8F6] border border-stone-200 rounded-xl p-3 flex items-start gap-2.5';
+      row.innerHTML = `
+        <textarea rows="2" placeholder="${placeholder}" class="textarea textarea-bordered w-full bg-white border-stone-200 focus:border-orange-600 text-sm leading-snug min-h-[2.75rem]">${value}</textarea>
+        <div class="flex items-center gap-1 shrink-0 pt-0.5">
+          <button type="button" onclick="moveItem(this, -1)" title="Lên" class="btn btn-xs btn-square btn-ghost border border-stone-200 bg-white text-zinc-600 hover:text-zinc-900">↑</button>
+          <button type="button" onclick="moveItem(this, 1)" title="Xuống" class="btn btn-xs btn-square btn-ghost border border-stone-200 bg-white text-zinc-600 hover:text-zinc-900">↓</button>
+          <button type="button" onclick="removeItem(this)" title="Xóa" class="btn btn-xs btn-square btn-ghost border border-stone-200 bg-white text-zinc-500 hover:text-red-600 hover:border-red-200">✕</button>
+        </div>
+      `;
+      return row;
+    }
+
+    function addRepeatableItem(containerId, placeholder, initialValue = '') {
+      const container = document.getElementById(containerId);
+      container.appendChild(createItemRow(initialValue, placeholder));
+    }
+
+    function moveItem(btn, direction) {
+      const row = btn.closest('div.bg-\\[\\#F9F8F6\\]');
+      const parent = row.parentElement;
+      if (direction === -1 && row.previousElementSibling) {
+        parent.insertBefore(row, row.previousElementSibling);
+      } else if (direction === 1 && row.nextElementSibling) {
+        parent.insertBefore(row.nextElementSibling, row);
+      }
+    }
+
+    function removeItem(btn) {
+      const row = btn.closest('div.bg-\\[\\#F9F8F6\\]');
+      const parent = row.parentElement;
+      if (parent.children.length <= 1) {
+        showToast('Cần giữ ít nhất 1 ý nội dung!', 'warning');
+        return;
+      }
+      row.remove();
+    }
+
+    function toggleNegotiableSalary(checkbox) {
+      const minEl = document.getElementById('sal-min');
+      const maxEl = document.getElementById('sal-max');
+      minEl.disabled = checkbox.checked;
+      maxEl.disabled = checkbox.checked;
+    }
+
+    // Seed initial items
+    addRepeatableItem('desc-list', 'VD: Phát triển RESTful API bằng Spring Boot 3...', 'Thiết kế, phát triển và tối ưu các dịch vụ backend sử dụng Java 17+ và Spring Boot 3.');
+    addRepeatableItem('desc-list', 'VD: Tối ưu câu truy vấn SQL Server...', 'Thiết kế CSDL trên Microsoft SQL Server, tối ưu truy vấn và phối hợp cùng đội Frontend Nuxt.');
+    addRepeatableItem('req-list', 'VD: Có từ 2 năm kinh nghiệm Java Backend...', 'Có ít nhất 2 năm kinh nghiệm lập trình Java Backend (Spring Boot, Spring Data JPA).');
+    addRepeatableItem('req-list', 'VD: Thành thạo SQL Server, Git, REST API...', 'Thành thạo SQL Server, thiết kế RESTful API và sử dụng Git.');
+    addRepeatableItem('benefit-list', 'VD: Lương tháng 13, thưởng hiệu suất...', 'Thu nhập cạnh tranh 25 – 40 triệu VNĐ/tháng, thưởng tháng 13 và thưởng hiệu suất dự án.');
+    addRepeatableItem('benefit-list', 'VD: Bảo hiểm sức khỏe, chế độ Hybrid...', 'Gói bảo hiểm sức khỏe FPT Care, làm việc linh hoạt Hybrid (tối đa 2 ngày/tuần tại nhà).');
+  </script>
+</body>
+</html>

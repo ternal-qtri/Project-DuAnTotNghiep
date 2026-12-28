@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vieclamhub">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Nhà tuyển dụng — ViecLamHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../assets/theme.css" />
+</head>
+<body class="min-h-screen bg-[#F9F8F6]">
+  <div class="drawer lg:drawer-open">
+    <input id="emp-drawer" type="checkbox" class="drawer-toggle" />
+
+    <!-- Main Content -->
+    <div class="drawer-content flex flex-col">
+      <!-- Topbar -->
+      <header class="navbar bg-white border-b border-stone-200 px-4 sm:px-6 h-16 sticky top-0 z-30">
+        <div class="flex-1 gap-3">
+          <label for="emp-drawer" class="btn btn-ghost btn-sm lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+          <h1 class="font-bold text-base sm:text-lg text-zinc-900">Dashboard Nhà tuyển dụng</h1>
+        </div>
+        <div class="flex-none gap-2.5">
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold">
+            Doanh nghiệp đã xác thực
+          </span>
+          <a href="./job-form.html" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0 font-semibold">
+            + Đăng tin mới
+          </a>
+        </div>
+      </header>
+
+      <!-- Workspace Body -->
+      <main class="p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto space-y-6">
+
+        <!-- 4 KPI Cards -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Tin đang hiển thị</span>
+              <span class="w-8 h-8 rounded-lg bg-stone-100 text-zinc-700 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-zinc-900 font-heading">6</div>
+            <div class="text-xs text-amber-700 font-medium">1 tin đang chờ Admin duyệt</div>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Tổng hồ sơ ứng tuyển</span>
+              <span class="w-8 h-8 rounded-lg bg-stone-100 text-zinc-700 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-zinc-900 font-heading">142</div>
+            <div class="text-xs font-medium text-emerald-700">+24 hồ sơ mới tuần này</div>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Ứng viên AI Match &ge; 85%</span>
+              <span class="w-8 h-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-orange-600 font-heading">38</div>
+            <div class="text-xs text-zinc-500">Chiếm 26.7% tổng hồ sơ</div>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-zinc-500">Lượt xem tin tuyển dụng</span>
+              <span class="w-8 h-8 rounded-lg bg-stone-100 text-zinc-700 flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+              </span>
+            </div>
+            <div class="text-3xl font-extrabold text-zinc-900 font-heading">3,840</div>
+            <div class="text-xs font-medium text-emerald-700">+14% so với tháng trước</div>
+          </div>
+        </section>
+
+        <!-- 2-Column Analytics & Operations -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+          <!-- Left Column (7 cols): Funnel + Weekly Bar Chart -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Funnel -->
+            <section class="bg-white border border-stone-200 rounded-2xl p-6 space-y-5">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h2 class="font-bold text-base text-zinc-900">Phễu chuyển đổi tuyển dụng</h2>
+                  <p class="text-xs text-zinc-500">Thống kê tháng 12/2026 trên toàn bộ tin đang chạy</p>
+                </div>
+                <span class="text-xs font-semibold text-zinc-500">142 hồ sơ</span>
+              </div>
+
+              <div class="space-y-4 text-xs">
+                <div class="space-y-1.5">
+                  <div class="flex justify-between font-medium"><span class="text-zinc-700">1. Hồ sơ đã nộp</span><span class="font-bold text-zinc-900">142 (100%)</span></div>
+                  <div class="w-full bg-stone-100 h-2.5 rounded-full overflow-hidden"><div class="bg-zinc-900 h-full rounded-full" style="width: 100%"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex justify-between font-medium"><span class="text-zinc-700">2. Đã xem & Sàng lọc AI</span><span class="font-bold text-zinc-900">98 (69%)</span></div>
+                  <div class="w-full bg-stone-100 h-2.5 rounded-full overflow-hidden"><div class="bg-orange-600 h-full rounded-full" style="width: 69%"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex justify-between font-medium"><span class="text-zinc-700">3. Mời phỏng vấn</span><span class="font-bold text-zinc-900">32 (22.5%)</span></div>
+                  <div class="w-full bg-stone-100 h-2.5 rounded-full overflow-hidden"><div class="bg-sky-600 h-full rounded-full" style="width: 22.5%"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex justify-between font-medium"><span class="text-zinc-700">4. Gửi Offer thành công</span><span class="font-bold text-emerald-700">8 (5.6%)</span></div>
+                  <div class="w-full bg-stone-100 h-2.5 rounded-full overflow-hidden"><div class="bg-emerald-600 h-full rounded-full" style="width: 8%"></div></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Weekly Applications Bar Chart (Pure CSS) -->
+            <section class="bg-white border border-stone-200 rounded-2xl p-6 space-y-5">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h2 class="font-bold text-base text-zinc-900">Lượt ứng tuyển 7 ngày gần nhất</h2>
+                  <p class="text-xs text-zinc-500">Tổng cộng 46 hồ sơ mới</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-7 gap-3 items-end h-36 pt-4 border-b border-stone-100 pb-2 text-center">
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-stone-200 rounded-t-md" style="height: 35%"></div>
+                  <span class="text-[11px] text-zinc-500">T2</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-stone-200 rounded-t-md" style="height: 55%"></div>
+                  <span class="text-[11px] text-zinc-500">T3</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-orange-600 rounded-t-md" style="height: 90%"></div>
+                  <span class="text-[11px] font-bold text-zinc-900">T4</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-stone-200 rounded-t-md" style="height: 65%"></div>
+                  <span class="text-[11px] text-zinc-500">T5</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-orange-500 rounded-t-md" style="height: 78%"></div>
+                  <span class="text-[11px] text-zinc-500">T6</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-stone-200 rounded-t-md" style="height: 40%"></div>
+                  <span class="text-[11px] text-zinc-500">T7</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <div class="w-full max-w-[28px] bg-stone-200 rounded-t-md" style="height: 28%"></div>
+                  <span class="text-[11px] text-zinc-500">CN</span>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column (5 cols): Top AI Candidates + Top Jobs -->
+          <div class="lg:col-span-5 space-y-6">
+            <section class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h2 class="font-bold text-base text-zinc-900">Ứng viên AI Match cao nhất</h2>
+                  <p class="text-xs text-zinc-500">Hồ sơ mới nộp phù hợp nhất</p>
+                </div>
+                <a href="./applicants.html" class="text-xs font-semibold text-orange-600 hover:underline">Xem tất cả →</a>
+              </div>
+
+              <div class="space-y-3">
+                <a href="./applicants.html" class="flex items-center justify-between p-3.5 rounded-xl bg-[#F9F8F6] border border-stone-200 hover:border-orange-500 transition">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-9 h-9 rounded-full bg-zinc-900 text-white font-bold text-xs flex items-center justify-center shrink-0">NA</div>
+                    <div class="min-w-0">
+                      <div class="text-sm font-bold text-zinc-900 truncate">Nguyễn Văn A</div>
+                      <div class="text-[11px] text-zinc-500 truncate">Senior Java Spring Boot</div>
+                    </div>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-700 text-xs font-bold shrink-0">92%</span>
+                </a>
+
+                <a href="./applicants.html" class="flex items-center justify-between p-3.5 rounded-xl bg-[#F9F8F6] border border-stone-200 hover:border-orange-500 transition">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-9 h-9 rounded-full bg-stone-200 text-zinc-800 font-bold text-xs flex items-center justify-center shrink-0">TB</div>
+                    <div class="min-w-0">
+                      <div class="text-sm font-bold text-zinc-900 truncate">Trần Thị B</div>
+                      <div class="text-[11px] text-zinc-500 truncate">Senior Java Spring Boot</div>
+                    </div>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-700 text-xs font-bold shrink-0">84%</span>
+                </a>
+
+                <a href="./applicants.html" class="flex items-center justify-between p-3.5 rounded-xl bg-[#F9F8F6] border border-stone-200 hover:border-orange-500 transition">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-9 h-9 rounded-full bg-stone-200 text-zinc-800 font-bold text-xs flex items-center justify-center shrink-0">LC</div>
+                    <div class="min-w-0">
+                      <div class="text-sm font-bold text-zinc-900 truncate">Lê Hoàng C</div>
+                      <div class="text-[11px] text-zinc-500 truncate">Frontend Nuxt / Vue.js</div>
+                    </div>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-full bg-stone-100 border border-stone-200 text-zinc-700 text-xs font-bold shrink-0">81%</span>
+                </a>
+              </div>
+            </section>
+
+            <section class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <h2 class="font-bold text-base text-zinc-900">Tin tuyển dụng đang chạy</h2>
+                <a href="./jobs.html" class="text-xs font-semibold text-orange-600 hover:underline">Quản lý →</a>
+              </div>
+              <div class="space-y-2.5 text-xs">
+                <div class="flex items-center justify-between p-3 rounded-xl border border-stone-200">
+                  <div>
+                    <div class="font-bold text-zinc-900">Senior Java Spring Boot Developer</div>
+                    <div class="text-zinc-500 mt-0.5">Hạn nộp: 15/01/2027</div>
+                  </div>
+                  <a href="./applicants.html" class="px-2.5 py-1 rounded-lg bg-orange-50 text-orange-700 font-bold">24 hồ sơ</a>
+                </div>
+                <div class="flex items-center justify-between p-3 rounded-xl border border-stone-200">
+                  <div>
+                    <div class="font-bold text-zinc-900">Business Analyst (Enterprise)</div>
+                    <div class="text-zinc-500 mt-0.5">Hạn nộp: 28/01/2027</div>
+                  </div>
+                  <a href="./applicants.html" class="px-2.5 py-1 rounded-lg bg-stone-100 text-zinc-700 font-bold">15 hồ sơ</a>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Dark Charcoal Sidebar -->
+    <div class="drawer-side z-40">
+      <label for="emp-drawer" class="drawer-overlay"></label>
+      <aside class="w-64 min-h-full bg-zinc-900 text-zinc-300 p-4 flex flex-col border-r border-zinc-800">
+        <a href="../index.html" class="flex items-center gap-2.5 text-lg font-extrabold font-heading text-white px-2 mb-7">
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          </span>
+          <span>ViecLam<span class="text-orange-500">Hub</span></span>
+        </a>
+
+        <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500 px-3 mb-2">Cổng Nhà tuyển dụng</div>
+        <ul class="menu gap-1 text-sm font-medium flex-1 px-0">
+          <li><a href="./dashboard.html" class="bg-orange-600 text-white font-semibold rounded-lg">Dashboard</a></li>
+          <li><a href="./jobs.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Quản lý tin tuyển dụng</a></li>
+          <li><a href="./job-form.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Đăng tin mới</a></li>
+          <li><a href="./applicants.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Ứng viên & AI Match</a></li>
+          <li><a href="./company-profile.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Hồ sơ công ty</a></li>
+        </ul>
+
+        <div class="pt-4 border-t border-zinc-800 space-y-3">
+          <div class="flex items-center gap-3 px-2">
+            <img src="../assets/fpt-logo.svg" alt="FPT Software" class="w-9 h-9 rounded-lg border border-zinc-700 bg-white p-0.5 shrink-0" />
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-white truncate">FPT Software</div>
+              <div class="text-[11px] text-emerald-400 truncate">Đã xác thực</div>
+            </div>
+          </div>
+          <a href="../index.html" class="btn btn-ghost btn-xs w-full justify-start text-zinc-400 hover:text-white">← Về trang chủ</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

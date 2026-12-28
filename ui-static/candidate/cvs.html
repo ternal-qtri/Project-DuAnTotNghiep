@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vieclamhub">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý CV & AI Parse — ViecLamHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../assets/theme.css" />
+</head>
+<body class="min-h-screen bg-[#F9F8F6]">
+  <div class="drawer lg:drawer-open">
+    <input id="candidate-drawer" type="checkbox" class="drawer-toggle" />
+
+    <!-- Main Content -->
+    <div class="drawer-content flex flex-col">
+      <!-- Topbar -->
+      <header class="navbar bg-white border-b border-stone-200 px-4 sm:px-6 h-16 sticky top-0 z-30">
+        <div class="flex-1 gap-3">
+          <label for="candidate-drawer" class="btn btn-ghost btn-sm lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+          <h1 class="font-bold text-base sm:text-lg text-zinc-900">Quản lý CV & Trích xuất AI</h1>
+        </div>
+        <div class="flex-none gap-2.5">
+          <span class="hidden sm:inline-flex text-xs text-zinc-500">Đã dùng 2 / 5 CV</span>
+          <button onclick="upload_cv_modal.showModal()" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0 font-semibold">
+            + Tải lên CV mới
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Body -->
+      <main class="p-4 sm:p-6 lg:p-8 max-w-6xl w-full mx-auto space-y-6">
+
+        <!-- Info Strip -->
+        <div class="bg-white border border-stone-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200 text-orange-600 flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+            </span>
+            <div>
+              <h2 class="font-bold text-sm text-zinc-900">AI tự động đọc và chuẩn hóa CV PDF</h2>
+              <p class="text-xs text-zinc-500 mt-0.5">
+                CV được đặt làm <strong>Mặc định</strong> sẽ được dùng để gợi ý việc làm phù hợp và chấm điểm AI Match khi bạn xem các tin tuyển dụng.
+              </p>
+            </div>
+          </div>
+          <button onclick="upload_cv_modal.showModal()" class="btn btn-sm btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900 shrink-0">
+            Tải PDF lên
+          </button>
+        </div>
+
+        <!-- CV 1: Default CV with full AI Parsed Preview -->
+        <section class="bg-white border-2 border-orange-600 rounded-2xl layered-shadow p-6 space-y-5">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-zinc-900 text-white flex items-center justify-center font-extrabold text-xs shrink-0">PDF</div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-bold text-lg text-zinc-900">CV_Java_Backend_2027.pdf</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-orange-600 text-white text-[11px] font-bold">Mặc định</span>
+                  <span class="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">Đã trích xuất AI</span>
+                </div>
+                <p class="text-xs text-zinc-500 mt-1">Tải lên: 20/12/2026 • Dung lượng: 420 KB • Ngôn ngữ: Tiếng Việt / Anh</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <a href="./ai-recommendations.html" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0 font-semibold">Tìm việc khớp CV</a>
+              <button onclick="showToast('Đang tải xuống CV_Java_Backend_2027.pdf...', 'info')" class="btn btn-sm btn-ghost border border-stone-200 text-zinc-700">Tải về</button>
+            </div>
+          </div>
+
+          <!-- AI Extracted Data Panel -->
+          <div class="bg-[#F9F8F6] border border-stone-200 rounded-xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Dữ liệu AI trích xuất từ CV</span>
+              <button onclick="showToast('Đã đồng bộ lại dữ liệu CV!', 'info')" class="text-xs font-semibold text-zinc-600 hover:text-orange-600">Phân tích lại</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pb-4 border-b border-stone-200/80 text-sm">
+              <div>
+                <div class="text-xs text-zinc-500">Vị trí mục tiêu</div>
+                <div class="font-bold text-zinc-900 mt-0.5">Java Backend Developer</div>
+              </div>
+              <div>
+                <div class="text-xs text-zinc-500">Kinh nghiệm làm việc</div>
+                <div class="font-bold text-zinc-900 mt-0.5">2.5 năm</div>
+              </div>
+              <div>
+                <div class="text-xs text-zinc-500">Trình độ học vấn</div>
+                <div class="font-bold text-zinc-900 mt-0.5">Cử nhân CNTT</div>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs text-zinc-500 mb-2">Kỹ năng nhận diện được (8):</div>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">Java 17</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">Spring Boot</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">Spring Security</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">SQL Server</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">JWT</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">RESTful API</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">Git</span>
+                <span class="px-2.5 py-1 rounded-md bg-white border border-stone-200 text-xs font-semibold text-zinc-800">Docker cơ bản</span>
+              </div>
+            </div>
+
+            <div class="pt-1">
+              <div class="text-xs text-zinc-500 mb-1.5">Tóm tắt kinh nghiệm nổi bật:</div>
+              <ul class="list-disc pl-5 space-y-1 text-xs text-zinc-700">
+                <li>Phát triển hệ thống REST API bằng Spring Boot 3 & SQL Server phục vụ hơn 50,000 người dùng.</li>
+                <li>Thiết kế phân quyền RBAC với JWT & Refresh Token, tối ưu câu truy vấn báo cáo giảm 40% thời gian phản hồi.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- CV 2: Secondary CV -->
+        <section class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-stone-100 border border-stone-200 text-zinc-700 flex items-center justify-center font-extrabold text-xs shrink-0">PDF</div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-bold text-lg text-zinc-900">CV_Fullstack_Nuxt_Spring.pdf</h3>
+                  <span class="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">Đã trích xuất AI</span>
+                </div>
+                <p class="text-xs text-zinc-500 mt-1">Tải lên: 12/12/2026 • Dung lượng: 385 KB • Kỹ năng: Nuxt 3, Vue 3, TypeScript, Spring Boot</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <button onclick="showToast('Đã đặt CV_Fullstack_Nuxt_Spring.pdf làm mặc định!')" class="btn btn-sm btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900">Đặt mặc định</button>
+              <button onclick="showToast('Đang tải xuống CV...', 'info')" class="btn btn-sm btn-ghost border border-stone-200 text-zinc-700">Tải về</button>
+              <button onclick="showToast('Đã xóa CV khỏi danh sách', 'warning')" class="btn btn-sm btn-ghost text-red-600 hover:bg-red-50">Xóa</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Dark Charcoal Sidebar -->
+    <div class="drawer-side z-40">
+      <label for="candidate-drawer" class="drawer-overlay"></label>
+      <aside class="w-64 min-h-full bg-zinc-900 text-zinc-300 p-4 flex flex-col border-r border-zinc-800">
+        <a href="../index.html" class="flex items-center gap-2.5 text-lg font-extrabold font-heading text-white px-2 mb-7">
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          </span>
+          <span>ViecLam<span class="text-orange-500">Hub</span></span>
+        </a>
+
+        <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500 px-3 mb-2">Không gian Ứng viên</div>
+        <ul class="menu gap-1 text-sm font-medium flex-1 px-0">
+          <li><a href="./dashboard.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Tổng quan</a></li>
+          <li><a href="./cvs.html" class="bg-orange-600 text-white font-semibold rounded-lg">Quản lý CV (AI Parse)</a></li>
+          <li><a href="./ai-recommendations.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">AI Gợi ý việc làm</a></li>
+          <li><a href="./applications.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Lịch sử ứng tuyển</a></li>
+          <li><a href="./saved-jobs.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Việc làm đã lưu</a></li>
+          <li><a href="./profile.html" class="hover:bg-zinc-800 hover:text-white rounded-lg">Hồ sơ cá nhân</a></li>
+        </ul>
+
+        <div class="pt-4 border-t border-zinc-800 space-y-3">
+          <div class="flex items-center gap-3 px-2">
+            <div class="w-9 h-9 rounded-full bg-orange-600 text-white font-bold text-xs flex items-center justify-center shrink-0">NA</div>
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-white truncate">Nguyễn Văn A</div>
+              <div class="text-[11px] text-zinc-400 truncate">Java Backend Dev</div>
+            </div>
+          </div>
+          <a href="../index.html" class="btn btn-ghost btn-xs w-full justify-start text-zinc-400 hover:text-white">← Về trang chủ</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Upload CV Modal -->
+  <dialog id="upload_cv_modal" class="modal">
+    <div class="modal-box bg-white border border-stone-200 rounded-2xl max-w-lg">
+      <h3 class="font-extrabold text-lg text-zinc-900">Tải lên CV mới (PDF)</h3>
+      <p class="text-xs text-zinc-500 mt-1">AI sẽ tự động đọc nội dung và trích xuất kỹ năng, kinh nghiệm từ file của bạn.</p>
+
+      <div class="space-y-4 mt-5">
+        <div class="form-control">
+          <label class="text-xs font-semibold text-zinc-700 mb-1.5">Tên gợi nhớ</label>
+          <input type="text" placeholder="VD: CV Java Backend 2027" class="input input-bordered w-full bg-[#F9F8F6] border-stone-200 text-sm" />
+        </div>
+        <div class="form-control">
+          <label class="text-xs font-semibold text-zinc-700 mb-1.5">Chọn file PDF (tối đa 5MB)</label>
+          <input type="file" accept=".pdf" class="file-input file-input-bordered w-full bg-[#F9F8F6] border-stone-200 text-sm" />
+        </div>
+        <label class="flex items-center gap-2.5 text-xs text-zinc-700 cursor-pointer pt-1">
+          <input type="checkbox" class="checkbox checkbox-primary checkbox-xs" checked />
+          Đặt làm CV mặc định để AI gợi ý việc làm
+        </label>
+      </div>
+
+      <div class="modal-action">
+        <form method="dialog" class="flex gap-2">
+          <button class="btn btn-ghost btn-sm text-zinc-600">Hủy</button>
+          <button type="button" onclick="upload_cv_modal.close(); showToast('Đã tải lên CV & AI đang trích xuất dữ liệu!');" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0 px-6 font-semibold">
+            Tải lên & Phân tích
+          </button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>

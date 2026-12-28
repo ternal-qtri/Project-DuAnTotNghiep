@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vieclamhub">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FPT Software — Hồ sơ Doanh nghiệp | ViecLamHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/theme.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="navbar max-w-7xl mx-auto px-4 sm:px-6 h-16">
+      <div class="navbar-start">
+        <a href="./index.html" class="flex items-center gap-2.5 text-lg font-extrabold font-heading text-zinc-900">
+          <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          </span>
+          <span>ViecLam<span class="text-orange-600">Hub</span></span>
+        </a>
+      </div>
+
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium text-sm text-zinc-600 gap-1">
+          <li><a href="./jobs.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">Việc làm</a></li>
+          <li><a href="./candidate/ai-recommendations.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">AI Gợi ý theo CV</a></li>
+          <li><a href="./company-detail.html" class="text-zinc-900 font-semibold bg-stone-100 rounded-lg">Công ty</a></li>
+          <li><a href="./candidate/dashboard.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">Ứng viên</a></li>
+          <li><a href="./employer/dashboard.html" class="hover:text-zinc-900 hover:bg-stone-100 rounded-lg">Nhà tuyển dụng</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-end gap-2">
+        <a href="./login.html" class="btn btn-ghost btn-sm text-zinc-700 font-medium">Đăng nhập</a>
+        <a href="./register.html" class="btn btn-sm bg-zinc-900 hover:bg-zinc-800 text-white border-0 font-medium px-4">Đăng ký</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Rich Company Cover Banner -->
+  <div class="relative bg-zinc-900 text-zinc-300 border-b border-zinc-800 pt-5 pb-32 overflow-hidden"
+       style="background-image: radial-gradient(circle at 85% 20%, rgba(234, 88, 12, 0.22), transparent 45%), linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 100% 100%, 44px 44px, 44px 44px;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between text-xs relative z-10">
+      <div class="flex items-center gap-2">
+        <a href="./index.html" class="hover:text-white transition">Trang chủ</a>
+        <span class="text-zinc-600">/</span>
+        <a href="./jobs.html" class="hover:text-white transition">Công ty</a>
+        <span class="text-zinc-600">/</span>
+        <span class="text-white font-medium">FPT Software</span>
+      </div>
+      <span class="hidden sm:inline-flex items-center gap-1.5 text-zinc-400">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+        Hồ sơ doanh nghiệp đã xác thực
+      </span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 -mt-24 pb-16 w-full flex-1 relative z-10 space-y-8">
+
+    <!-- Overlapping Company Identity Card -->
+    <section class="bg-white border border-stone-200 rounded-2xl layered-shadow p-6 sm:p-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+          <!-- Company Image Logo -->
+          <div class="w-24 h-24 rounded-2xl bg-white border border-stone-200 p-1.5 shadow-md shrink-0 overflow-hidden">
+            <img src="./assets/fpt-logo.svg" alt="FPT Software Logo" class="w-full h-full object-cover rounded-xl" />
+          </div>
+
+          <div class="space-y-1.5">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900">FPT Software</h1>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+                Đã xác thực
+              </span>
+            </div>
+            <p class="text-sm text-zinc-600">Đối tác Chuyển đổi số & Phát triển Phần mềm Toàn cầu</p>
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-zinc-500 pt-1">
+              <span>Công nghệ thông tin</span>
+              <span>•</span>
+              <span>10,000+ nhân sự</span>
+              <span>•</span>
+              <span>Hà Nội, TP. Hồ Chí Minh, Đà Nẵng</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <button id="follow-btn" onclick="toggleFollowCompany(this)" data-followed="false" class="btn bg-orange-600 hover:bg-orange-700 text-white border-0 px-6 font-semibold">
+            + Theo dõi công ty
+          </button>
+          <a href="#open-positions" class="btn btn-outline border-stone-300 text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900">
+            42 vị trí đang tuyển
+          </a>
+        </div>
+      </div>
+
+      <!-- Company Highlights Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6 pt-6 border-t border-stone-100">
+        <div>
+          <div class="text-xs text-zinc-500">Đánh giá nhân viên</div>
+          <div class="text-lg font-extrabold text-zinc-900 mt-0.5 flex items-center gap-1.5">
+            4.6 / 5.0 <span class="text-orange-600 text-sm">★</span>
+          </div>
+        </div>
+        <div>
+          <div class="text-xs text-zinc-500">Tỷ lệ phản hồi hồ sơ</div>
+          <div class="text-lg font-extrabold text-zinc-900 mt-0.5">94% trong 48h</div>
+        </div>
+        <div>
+          <div class="text-xs text-zinc-500">Chế độ làm việc</div>
+          <div class="text-lg font-extrabold text-zinc-900 mt-0.5">Hybrid / Onsite</div>
+        </div>
+        <div>
+          <div class="text-xs text-zinc-500">Người theo dõi</div>
+          <div class="text-lg font-extrabold text-orange-600 mt-0.5" id="follower-count">18,420</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Body -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+
+      <!-- Left Column (8 cols) -->
+      <div class="lg:col-span-8 space-y-6">
+
+        <!-- About Company -->
+        <section class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 space-y-5">
+          <h2 class="text-xl font-extrabold text-zinc-900">Giới thiệu doanh nghiệp</h2>
+          <p class="text-sm text-zinc-700 leading-relaxed">
+            FPT Software là công ty thành viên thuộc Tập đoàn FPT, chuyên cung cấp dịch vụ phát triển phần mềm, chuyển đổi số, trí tuệ nhân tạo (AI), dữ liệu lớn và điện toán đám mây cho hơn 1,000 khách hàng toàn cầu tại Mỹ, Nhật Bản, Châu Âu và Châu Á – Thái Bình Dương.
+          </p>
+          <p class="text-sm text-zinc-700 leading-relaxed">
+            Với hệ sinh thái campus hiện đại tại Hà Nội, TP. Hồ Chí Minh, Đà Nẵng và Quy Nhơn, chúng tôi xây dựng môi trường làm việc chuẩn quốc tế, nơi kỹ sư Việt Nam trực tiếp tham gia kiến tạo các hệ thống quy mô hàng triệu người dùng.
+          </p>
+
+          <!-- Tech & Domain Stack -->
+          <div class="pt-4 border-t border-stone-100 space-y-3">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-zinc-500">Công nghệ & Lĩnh vực trọng tâm</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-lg bg-[#F9F8F6] border border-stone-200 text-xs font-semibold text-zinc-800">Java / Spring Boot</span>
+              <span class="px-3 py-1 rounded-lg bg-[#F9F8F6] border border-stone-200 text-xs font-semibold text-zinc-800">Nuxt / Vue.js / React</span>
+              <span class="px-3 py-1 rounded-lg bg-[#F9F8F6] border border-stone-200 text-xs font-semibold text-zinc-800">SQL Server / Oracle</span>
+              <span class="px-3 py-1 rounded-lg bg-[#F9F8F6] border border-stone-200 text-xs font-semibold text-zinc-800">AWS / Azure Cloud</span>
+              <span class="px-3 py-1 rounded-lg bg-[#F9F8F6] border border-stone-200 text-xs font-semibold text-zinc-800">Generative AI & Data</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Culture & Benefits Grid -->
+        <section class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 space-y-5">
+          <div>
+            <h2 class="text-xl font-extrabold text-zinc-900">Phúc lợi & Văn hóa làm việc</h2>
+            <p class="text-xs text-zinc-500 mt-1">Những giá trị dành cho thành viên tại FPT Software</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-[#F9F8F6] border border-stone-200 space-y-1.5">
+              <div class="text-sm font-bold text-zinc-900">Thu nhập & Thưởng hiệu suất</div>
+              <p class="text-xs text-zinc-600 leading-relaxed">Lương tháng 13, thưởng dự án, xét tăng lương 2 lần/năm theo năng lực thực tế.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[#F9F8F6] border border-stone-200 space-y-1.5">
+              <div class="text-sm font-bold text-zinc-900">Bảo hiểm sức khỏe FPT Care</div>
+              <p class="text-xs text-zinc-600 leading-relaxed">Bảo hiểm toàn diện cho nhân viên và gói ưu đãi đặc biệt dành cho người thân.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[#F9F8F6] border border-stone-200 space-y-1.5">
+              <div class="text-sm font-bold text-zinc-900">Đào tạo & Chứng chỉ Quốc tế</div>
+              <p class="text-xs text-zinc-600 leading-relaxed">Tài trợ 100% lệ phí thi chứng chỉ AWS, Azure, Java, PMP và tài khoản Udemy Business.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[#F9F8F6] border border-stone-200 space-y-1.5">
+              <div class="text-sm font-bold text-zinc-900">Cơ hội làm việc toàn cầu</div>
+              <p class="text-xs text-zinc-600 leading-relaxed">Cơ hội onsite ngắn hạn hoặc dài hạn tại Nhật Bản, Singapore, Mỹ và Đức.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Open Positions -->
+        <section id="open-positions" class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h2 class="text-xl font-extrabold text-zinc-900">Vị trí đang tuyển (3)</h2>
+              <p class="text-xs text-zinc-500 mt-0.5">Ứng tuyển trực tiếp với AI CV Matching</p>
+            </div>
+            <select onchange="filterCompanyJobs(this.value)" class="select select-bordered select-sm bg-[#F9F8F6] border-stone-200 text-xs">
+              <option value="all" selected>Tất cả địa điểm</option>
+              <option value="Hà Nội">Hà Nội</option>
+              <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+            </select>
+          </div>
+
+          <div id="company-jobs-list" class="space-y-3.5">
+            <div class="job-card rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-loc="Hà Nội">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="./job-detail.html" class="font-bold text-zinc-900 hover:text-orange-600 transition">Senior Java Spring Boot Developer</a>
+                  <span class="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-700 text-[11px] font-bold">AI 92%</span>
+                </div>
+                <p class="text-xs text-zinc-500">Hà Nội • 2 - 4 năm KN • Full-time</p>
+              </div>
+              <div class="flex items-center justify-between sm:justify-end gap-4 shrink-0">
+                <span class="text-sm font-extrabold text-zinc-900">25 - 40 triệu</span>
+                <a href="./job-detail.html" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0">Ứng tuyển</a>
+              </div>
+            </div>
+
+            <div class="job-card rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-loc="TP. Hồ Chí Minh">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="./job-detail.html" class="font-bold text-zinc-900 hover:text-orange-600 transition">Frontend Nuxt / Vue.js Developer</a>
+                  <span class="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-700 text-[11px] font-bold">AI 88%</span>
+                </div>
+                <p class="text-xs text-zinc-500">TP. Hồ Chí Minh • 1 - 3 năm KN • Hybrid</p>
+              </div>
+              <div class="flex items-center justify-between sm:justify-end gap-4 shrink-0">
+                <span class="text-sm font-extrabold text-zinc-900">18 - 30 triệu</span>
+                <a href="./job-detail.html" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0">Ứng tuyển</a>
+              </div>
+            </div>
+
+            <div class="job-card rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-loc="Hà Nội">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="./job-detail.html" class="font-bold text-zinc-900 hover:text-orange-600 transition">Business Analyst (Enterprise Systems)</a>
+                  <span class="px-2 py-0.5 rounded-full bg-stone-100 border border-stone-200 text-zinc-700 text-[11px] font-semibold">Mới</span>
+                </div>
+                <p class="text-xs text-zinc-500">Hà Nội • 2+ năm KN • Full-time</p>
+              </div>
+              <div class="flex items-center justify-between sm:justify-end gap-4 shrink-0">
+                <span class="text-sm font-extrabold text-zinc-900">20 - 32 triệu</span>
+                <a href="./job-detail.html" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0">Ứng tuyển</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column (4 cols) -->
+      <aside class="lg:col-span-4 space-y-6">
+
+        <!-- Contact & Office Card -->
+        <div class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <h3 class="font-bold text-base text-zinc-900">Thông tin doanh nghiệp</h3>
+          <div class="space-y-3 text-xs pt-2 border-t border-stone-100">
+            <div class="flex justify-between gap-2">
+              <span class="text-zinc-400">Website</span>
+              <a href="#" class="font-semibold text-orange-600 hover:underline">fptsoftware.com</a>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-zinc-400">Ngành nghề</span>
+              <span class="font-medium text-zinc-800">Công nghệ thông tin</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-zinc-400">Quy mô</span>
+              <span class="font-medium text-zinc-800">10,000+ nhân sự</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-zinc-400">Thời gian làm việc</span>
+              <span class="font-medium text-zinc-800">Thứ 2 – Thứ 6</span>
+            </div>
+            <div class="pt-2 border-t border-stone-100">
+              <span class="text-zinc-400 block mb-1">Trụ sở chính</span>
+              <span class="font-medium text-zinc-800 leading-relaxed block">
+                FPT Ville, Khu Công nghệ cao Hòa Lạc, Thạch Thất, Hà Nội
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Employee Rating Breakdown -->
+        <div class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base text-zinc-900">Đánh giá từ nhân viên</h3>
+            <span class="text-sm font-extrabold text-orange-600">4.6 ★</span>
+          </div>
+          <div class="space-y-3 text-xs">
+            <div>
+              <div class="flex justify-between mb-1"><span class="text-zinc-600">Lương & Phúc lợi</span><span class="font-bold text-zinc-900">4.5</span></div>
+              <progress class="progress progress-primary w-full h-1.5" value="90" max="100"></progress>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="text-zinc-600">Đào tạo & Phát triển</span><span class="font-bold text-zinc-900">4.8</span></div>
+              <progress class="progress progress-primary w-full h-1.5" value="96" max="100"></progress>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="text-zinc-600">Văn hóa & Quản lý</span><span class="font-bold text-zinc-900">4.5</span></div>
+              <progress class="progress progress-primary w-full h-1.5" value="90" max="100"></progress>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job Alert CTA -->
+        <div class="bg-zinc-900 text-white rounded-2xl p-6 space-y-3">
+          <div class="text-xs font-bold uppercase tracking-wider text-orange-500">Thông báo việc làm</div>
+          <h3 class="font-bold text-base leading-snug">Nhận tin tuyển dụng mới từ FPT Software</h3>
+          <p class="text-xs text-zinc-400">Hệ thống sẽ gửi email khi có vị trí mới khớp với CV của bạn.</p>
+          <button onclick="showToast('Đã bật thông báo việc làm từ FPT Software!')" class="btn btn-sm bg-orange-600 hover:bg-orange-700 text-white border-0 w-full mt-1">
+            Đăng ký nhận thông báo
+          </button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="./assets/app.js"></script>
+  <script>
+    function toggleFollowCompany(btn) {
+      const followed = btn.dataset.followed === 'true';
+      const countEl = document.getElementById('follower-count');
+      btn.dataset.followed = (!followed).toString();
+      if (!followed) {
+        btn.textContent = '✓ Đang theo dõi';
+        btn.className = 'btn bg-zinc-900 hover:bg-zinc-800 text-white border-0 px-6 font-semibold';
+        countEl.textContent = '18,421';
+        showToast('Đã theo dõi công ty FPT Software!');
+      } else {
+        btn.textContent = '+ Theo dõi công ty';
+        btn.className = 'btn bg-orange-600 hover:bg-orange-700 text-white border-0 px-6 font-semibold';
+        countEl.textContent = '18,420';
+        showToast('Đã hủy theo dõi công ty.', 'info');
+      }
+    }
+
+    function filterCompanyJobs(loc) {
+      document.querySelectorAll('#company-jobs-list > div').forEach(card => {
+        card.style.display = (loc === 'all' || card.dataset.loc === loc) ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
